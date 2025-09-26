@@ -8,3 +8,6 @@ Thumbs.db
 
 # Docker artefacts (opcional)
 *.log
+
+# No subir los datos crudos
+data/yelp_dataset/
