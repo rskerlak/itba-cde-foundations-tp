@@ -11,3 +11,4 @@ Thumbs.db
 
 # No subir los datos crudos
 data/yelp_dataset/
+reports_out/
